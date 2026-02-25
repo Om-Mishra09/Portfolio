@@ -59,6 +59,22 @@ export const PROJECTS = [
         image: null, 
         source_code_link: "https://github.com/Om-Mishra09/Trackify",
         demo_link: "https://trackify-gules.vercel.app/", 
+    },
+    {
+        title: "Dentrite Whiteboard",
+        techStack: ["React", "Node.js", "Socket.io", "Fabric.js", "Clerk", "Tailwind CSS"],
+        description: "A real-time collaborative workspace featuring live multi-user drawing, remote cursors, secure authentication, and PDF/PNG canvas exports.",
+        image: null, 
+        source_code_link: "https://github.com/Om-Mishra09/collaborative-whiteboard",
+        demo_link: "https://collaborative-whiteboard-tawny.vercel.app/", 
+    },
+    {
+        title: "Offline AI Tutor (SIH 2025)",
+        techStack: ["Python", "Qwen 1.5B", "RAG", "Edge Computing", "QR Sync"], 
+        description: "An offline AI education ecosystem for rural areas powered by a locally optimized 1.5B Qwen model and RAG. Features custom edge-computing protocols and a QR-sync tracking system. Reached the SIH 2025 National Waitlist.",
+        image: null, 
+        source_code_link: "https://github.com/Om-Mishra09/CookinSIH", 
+        demo_link: "https://drive.google.com/file/d/1zVWc_7-dSbdYg0XmV5dB7dxO3Z-8EAao/view", 
     }
 ];
 

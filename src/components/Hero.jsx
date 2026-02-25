@@ -91,7 +91,7 @@ const Hero = () => {
               <span className="text-green-400">'Node.js'</span>, <span className="text-green-400">'React'</span>, <span className="text-green-400">'SQL'</span>,
             </div>
             <div className="pl-8">
-              <span className="text-green-400">'Prisma'</span>, <span className="text-green-400">'Docker'</span>
+              <span className="text-green-400">'Prisma'</span>, <span className="text-green-400">'Express.js'</span>
             </div>
             <div className="pl-4">
               <span className="text-yellow-400">]</span>,
